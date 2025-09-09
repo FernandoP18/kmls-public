@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="22712U077S" id="22712U077S">
+	<SimpleField name="Real_name" type="string"></SimpleField>
+	<SimpleField name="Descriptio" type="string"></SimpleField>
+	<SimpleField name="Distritos_" type="string"></SimpleField>
+	<SimpleField name="Number" type="string"></SimpleField>
+	<SimpleField name="Estrato" type="string"></SimpleField>
+	<SimpleField name="Manzanas" type="string"></SimpleField>
+	<SimpleField name="Comentario" type="string"></SimpleField>
+	<SimpleField name="IDDIST" type="string"></SimpleField>
+	<SimpleField name="ID" type="string"></SimpleField>
+	<SimpleField name="AREA" type="string"></SimpleField>
+	<SimpleField name="Bck Danger" type="string"></SimpleField>
+	<SimpleField name="area_km2" type="float"></SimpleField>
+</Schema>
+<Folder><name>22712U077S</name>
+  <Placemark>
+	<name>22712U077S</name>
+	<name>22712</name>
+	<description>22712U077S</description>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#22712U077S">
+		<SimpleData name="Real_name">&lt;br&gt;&lt;br&gt;&lt;br&gt; &lt;table border=&quot;1&quot; padding=&quot;0&quot;&gt; &lt;tr&gt;&lt;td&gt;Name&lt;/td&gt;&lt;td&gt;22712U077&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Area&lt;/td&gt;&lt;td&gt;0.026485411563703&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Lat&lt;/td&gt;&lt;td&gt;-12.063261&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Long&lt;/td&gt;&lt;td&gt;-76.935688&lt;/td&gt;&lt;/tr&gt;</SimpleData>
+		<SimpleData name="Descriptio">U077</SimpleData>
+		<SimpleData name="Distritos_">U</SimpleData>
+		<SimpleData name="Number">5</SimpleData>
+		<SimpleData name="Manzanas">150103</SimpleData>
+		<SimpleData name="Comentario">44722</SimpleData>
+		<SimpleData name="IDDIST">73049</SimpleData>
+		<SimpleData name="AREA">0</SimpleData>
+	</SchemaData></ExtendedData>
+      <MultiGeometry><Polygon><outerBoundaryIs><LinearRing><coordinates>-76.935867,-12.064046,0 -76.936222,-12.063975,0 -76.936326,-12.063655,0 -76.935945,-12.063483,0 -76.936015,-12.063333,0 -76.936346,-12.062495,0 -76.935737,-12.062277,0 -76.935204,-12.063576,0 -76.933923,-12.063432,0 -76.933954,-12.064173,0 -76.935102,-12.064245,0 -76.935323,-12.063987,0 -76.935698,-12.063968,0 -76.935867,-12.064046,0</coordinates></LinearRing></outerBoundaryIs></Polygon><Polygon><outerBoundaryIs><LinearRing><coordinates>-76.9419859636454,-12.0336207176616,0 -76.9397834041801,-12.0335020058821,0 -76.9396938711038,-12.0339549520278,0 -76.9387975391905,-12.0338279762152,0 -76.9387282262205,-12.0341616623716,0 -76.9385332843759,-12.0346080402601,0 -76.9401062011904,-12.0353523885885,0 -76.9397544883342,-12.0361589783786,0 -76.940215322131,-12.0363405111479,0 -76.9399799281757,-12.0368719412371,0 -76.9405601203484,-12.0371316034194,0 -76.9419859636454,-12.0336207176616,0</coordinates></LinearRing></outerBoundaryIs></Polygon></MultiGeometry>
+  </Placemark>
+</Folder>
+</Document></kml>

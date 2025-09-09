@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="22742U423S" id="22742U423S">
+	<SimpleField name="Real_name" type="string"></SimpleField>
+	<SimpleField name="Descriptio" type="string"></SimpleField>
+	<SimpleField name="Distritos_" type="string"></SimpleField>
+	<SimpleField name="Number" type="string"></SimpleField>
+	<SimpleField name="Estrato" type="string"></SimpleField>
+	<SimpleField name="Manzanas" type="string"></SimpleField>
+	<SimpleField name="Comentario" type="string"></SimpleField>
+	<SimpleField name="IDDIST" type="string"></SimpleField>
+	<SimpleField name="ID" type="string"></SimpleField>
+	<SimpleField name="AREA" type="string"></SimpleField>
+	<SimpleField name="Bck Danger" type="string"></SimpleField>
+	<SimpleField name="area_km2" type="float"></SimpleField>
+</Schema>
+<Folder><name>22742U423S</name>
+  <Placemark>
+	<name>22742U423S</name>
+	<name>22742</name>
+	<description>22742U423S</description>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#22742U423S">
+		<SimpleData name="Real_name">&lt;br&gt;&lt;br&gt;&lt;br&gt; &lt;table border=&quot;1&quot; padding=&quot;0&quot;&gt; &lt;tr&gt;&lt;td&gt;AREA&lt;/td&gt;&lt;td&gt;0.0343534252533223&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;LAT&lt;/td&gt;&lt;td&gt;-12.133489&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;LONG&lt;/td&gt;&lt;td&gt;-76.962106&lt;/td&gt;&lt;/tr&gt;</SimpleData>
+		<SimpleData name="Descriptio">U423</SimpleData>
+		<SimpleData name="Distritos_">U</SimpleData>
+		<SimpleData name="Number">5</SimpleData>
+		<SimpleData name="Manzanas">150133</SimpleData>
+		<SimpleData name="Comentario">37039</SimpleData>
+		<SimpleData name="IDDIST">34220</SimpleData>
+		<SimpleData name="AREA">0</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>-76.960647,-12.132813,0 -76.962175,-12.134194,0 -76.961976,-12.134531,0 -76.962338,-12.134856,0 -76.963565,-12.133457,0 -76.963274,-12.133225,0 -76.962858,-12.133552,0 -76.961221,-12.132122,0 -76.960647,-12.132813,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+</Folder>
+</Document></kml>

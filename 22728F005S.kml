@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<kml xmlns="http://www.opengis.net/kml/2.2">
+<Document id="root_doc">
+<Schema name="22728F005S" id="22728F005S">
+	<SimpleField name="Real_name" type="string"></SimpleField>
+	<SimpleField name="Descriptio" type="string"></SimpleField>
+	<SimpleField name="Distritos_" type="string"></SimpleField>
+	<SimpleField name="Number" type="string"></SimpleField>
+	<SimpleField name="Estrato" type="string"></SimpleField>
+	<SimpleField name="Manzanas" type="string"></SimpleField>
+	<SimpleField name="Comentario" type="string"></SimpleField>
+	<SimpleField name="IDDIST" type="string"></SimpleField>
+	<SimpleField name="ID" type="string"></SimpleField>
+	<SimpleField name="AREA" type="string"></SimpleField>
+	<SimpleField name="Bck Danger" type="string"></SimpleField>
+	<SimpleField name="area_km2" type="float"></SimpleField>
+</Schema>
+<Folder><name>22728F005S</name>
+  <Placemark>
+	<name>22728F005S</name>
+	<name>22728</name>
+	<description>22728F005S</description>
+	<Style><LineStyle><color>ff0000ff</color></LineStyle><PolyStyle><fill>0</fill></PolyStyle></Style>
+	<ExtendedData><SchemaData schemaUrl="#22728F005S">
+		<SimpleData name="Real_name">&lt;br&gt;&lt;br&gt;&lt;br&gt; &lt;table border=&quot;1&quot; padding=&quot;0&quot;&gt; &lt;tr&gt;&lt;td&gt;Name__1&lt;/td&gt;&lt;td&gt;22728F005&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Area&lt;/td&gt;&lt;td&gt;0.325764199247731&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Lat&lt;/td&gt;&lt;td&gt;-12.275442&lt;/td&gt;&lt;/tr&gt; &lt;tr&gt;&lt;td&gt;Long&lt;/td&gt;&lt;td&gt;-76.870795&lt;/td&gt;&lt;/tr&gt;</SimpleData>
+		<SimpleData name="Descriptio">F005</SimpleData>
+		<SimpleData name="Distritos_">F</SimpleData>
+		<SimpleData name="Number">7</SimpleData>
+		<SimpleData name="Manzanas">150119</SimpleData>
+		<SimpleData name="Comentario">46920</SimpleData>
+		<SimpleData name="IDDIST">324505</SimpleData>
+		<SimpleData name="AREA">0</SimpleData>
+	</SchemaData></ExtendedData>
+      <Polygon><outerBoundaryIs><LinearRing><coordinates>-76.870208,-12.276518,0 -76.872473,-12.27413,0 -76.873798,-12.276055,0 -76.873798,-12.276067,0 -76.871371,-12.278277,0 -76.872805,-12.280006,0 -76.876413,-12.277067,0 -76.874865,-12.275202,0 -76.876337,-12.273826,0 -76.874465,-12.27163,0 -76.874175,-12.271262,0 -76.873583,-12.271696,0 -76.872916,-12.270878,0 -76.871798,-12.271639,0 -76.87114,-12.271909,0 -76.872092,-12.273492,0 -76.871143,-12.274417,0 -76.870246,-12.275311,0 -76.870445,-12.275534,0 -76.869801,-12.276224,0 -76.870208,-12.276518,0</coordinates></LinearRing></outerBoundaryIs></Polygon>
+  </Placemark>
+</Folder>
+</Document></kml>
